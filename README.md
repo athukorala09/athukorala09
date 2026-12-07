@@ -31,7 +31,7 @@ I build clean, user-friendly interfaces and make sure they work the way they sho
 
 ## 📫 Let's Connect
 
-- 💼 LinkedIn: [amindiathukorala](https://www.linkedin.com/in/amindiathukorala-78a9b7386)
+- 💼 LinkedIn: https://linkedin.com/in/amindi-athukorala-78a9b7386
 - 🌐 Portfolio: [amindi-athukorala.netlify.app](https://amindi-athukorala.netlify.app/)
 
 ---
