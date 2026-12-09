@@ -32,8 +32,7 @@ I build clean, user-friendly interfaces and make sure they work the way they sho
 ## 📫 Let's Connect
 
 - 💼 LinkedIn: https://linkedin.com/in/amindi-athukorala-78a9b7386
-- 🌐 Portfolio: [amindi-athukorala.netlify.app](https://amindi-athukorala.netlify.app/)
-
+- 🌐 Portfolio: https://my-portfolio-nine-sigma-34.vercel.app/
 ---
 
 ⭐ Thanks for stopping by! Feel free to explore my repositories and get in touch.## Hi there 👋
